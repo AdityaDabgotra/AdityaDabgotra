@@ -167,50 +167,40 @@ graph TD
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🧠 Notes Summariser (YouTube)
-> Turn lectures into study notes: captions → Gemini summaries, flashcards, quizzes—saved per user
+### 🔀 StackMigrate
+> Agentic migration of code modules between supported tech stacks, with sandboxed tests, bounded retries and human-approved publishing.
 
-**Stack:** React · Node.js · Gemini API  
-**Status:** `🟢 Active`
+**Stack:** Python · LangGraph · FastAPI · Docker · PostgreSQL · Redis  
+**Status:** `🟢 Active Development`
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/AdityaDabgotra/Notes_summariser)
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/AdityaDabgotra/StackMigrate)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤝 DevCollab
-> Where developers meet projects—discover, apply, and build together
+### 📰 Meridian
+> A multi-agent newsroom for drafting stories, investigating claims and tracing evidence back to its original sources.
 
-**Stack:** TypeScript · Full stack · Vercel  
-**Status:** `🟢 Active`
+**Stack:** Python · LangGraph · Next.js · TypeScript  
+**Status:** `🟢 Active Development`
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/AdityaDabgotra/DevCollab)
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/AdityaDabgotra/Multi_Agent_News_Generator)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td colspan="2" valign="top">
 
-### 🚗 Car Damage Analyser
-> CV maps body regions from damage clips; an LLM outputs insurer-ready repair vs replace recommendations
+### 🍁 Chinar
+> A statically typed programming language with Hinglish keywords, a bytecode compiler and VM, browser playground, and VS Code extension.
 
-**Stack:** TypeScript · Computer Vision · LLM  
-**Status:** `🟢 Active`
+**Stack:** C · WebAssembly · JavaScript · VS Code  
+**Status:** `🟢 Active Development`
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/AdityaDabgotra/Car_Damage_Analyser)
-
-</td>
-<td width="50%">
-
-### 🔒 Cyber Security Lab *(WIP)*
-> Personal CTF writeups, pentest notes & exploit scripts
-
-**Stack:** Python · Kali · Metasploit  
-**Status:** `🔵 Research Phase`
-
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/AdityaDabgotra/)
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/AdityaDabgotra/Chinar)
+[![Releases](https://img.shields.io/badge/Download_Releases-00b894?style=for-the-badge&logo=github)](https://github.com/AdityaDabgotra/Chinar/releases/latest)
 
 </td>
 </tr>
@@ -250,7 +240,7 @@ graph TD
 ```javascript
 const aditya = {
   currentlyLearning : ["Penetration Testing", "LLM Engineering", "Blockchain Dev"],
-  building          : ["AI Tools", "Security Scripts", "Full Stack Apps"],
+  building          : ["StackMigrate", "Meridian", "Chinar"],
   reading           : ["The Web Application Hacker's Handbook", "CLRS Algorithms"],
   funFact           : "I debug with console.log and I'm not ashamed.",
   availableFor      : "Open source collabs, freelance, & full-time roles 🚀"
